@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 416" width="880" height="416" role="img" aria-label="Projets phares : Feyt&#39;Asso, DrivPilot, SaaSBat, TotalEnergies 24h du Mans">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; }
+    </style>
+  </defs>
+
+  <text x="2" y="16" class="mono" font-size="10.5" font-weight="600" letter-spacing="1.6" fill="#6E162B">01 · TRAVAUX RÉCENTS</text>
+  <text x="2" y="47" class="sans" font-size="28" font-weight="800" letter-spacing="-0.8" fill="#1A1615">Projets phares</text>
+  <text x="878" y="44" text-anchor="end" class="sans" font-size="12.5" fill="#6E635D">4 sélections parmi 14 réalisations</text>
+
+  
+  <g transform="translate(0, 66)">
+    <rect x="0.75" y="0.75" width="428.5" height="164.5" rx="14" fill="#FFFFFF" stroke="#6E162B" stroke-width="1.5" />
+    <rect x="24" y="0.75" width="96" height="3" rx="1.5" fill="#6E162B" />
+    <rect x="24" y="22" width="126" height="20" rx="5" fill="#6E162B" />
+    <text x="87" y="35.5" text-anchor="middle" class="mono" font-size="9" font-weight="700" letter-spacing="0.6" fill="#FFFFFF">LAURÉAT · SAÉ 501</text>
+    <text x="406" y="35.5" text-anchor="end" class="mono" font-size="9.5" letter-spacing="0.6" fill="#7D716B">FULL-STACK &amp; SAAS</text>
+    <text x="24" y="72" class="sans" font-size="18.5" font-weight="700" letter-spacing="-0.4" fill="#1A1615">Feyt'Asso — Ville de Feytiat</text>
+    <text x="24" y="96" class="sans" font-size="12.2" fill="#524944">Portail vie associative retenu face à 2 équipes concurrentes.</text>
+    <text x="24" y="113" class="sans" font-size="12.2" fill="#524944">Réservations, subventions, coffre-fort, PDF &amp; chatbot IA.</text>
+    <g transform="translate(24, 130)">
+      <rect x="0" y="0" width="74" height="22" rx="6" fill="#F6ECEF" stroke="#E0C8CE" stroke-width="1" />
+      <text x="37" y="14.5" text-anchor="middle" class="mono" font-size="9.5" fill="#6E162B">Next.js 16</text>
+      <rect x="81" y="0" width="80" height="22" rx="6" fill="#F6ECEF" stroke="#E0C8CE" stroke-width="1" />
+      <text x="121" y="14.5" text-anchor="middle" class="mono" font-size="9.5" fill="#6E162B">Symfony 8.1</text>
+      <rect x="168" y="0" width="70" height="22" rx="6" fill="#F6ECEF" stroke="#E0C8CE" stroke-width="1" />
+      <text x="203" y="14.5" text-anchor="middle" class="mono" font-size="9.5" fill="#6E162B">MySQL 8.4</text>
+      <rect x="245" y="0" width="54" height="22" rx="6" fill="#F6ECEF" stroke="#E0C8CE" stroke-width="1" />
+      <text x="272" y="14.5" text-anchor="middle" class="mono" font-size="9.5" fill="#6E162B">Docker</text>
+      <rect x="306" y="0" width="74" height="22" rx="6" fill="#F6ECEF" stroke="#E0C8CE" stroke-width="1" />
+      <text x="343" y="14.5" text-anchor="middle" class="mono" font-size="9.5" fill="#6E162B">Playwright</text>
+    </g>
+  </g>
+
+  
+  <g transform="translate(450, 66)">
+    <rect x="0.75" y="0.75" width="428.5" height="164.5" rx="14" fill="#FFFFFF" stroke="#E2D9CE" stroke-width="1.2" />
+    <rect x="24" y="22" width="82" height="20" rx="5" fill="#F2E4E7" stroke="#DFC4CA" stroke-width="1" />
+    <text x="65" y="35.5" text-anchor="middle" class="mono" font-size="9" font-weight="700" letter-spacing="0.6" fill="#6E162B">PERSONNEL</text>
+    <text x="406" y="35.5" text-anchor="end" class="mono" font-size="9.5" letter-spacing="0.6" fill="#7D716B">FULL-STACK &amp; SAAS</text>
+    <text x="24" y="72" class="sans" font-size="18.5" font-weight="700" letter-spacing="-0.4" fill="#1A1615">DrivPilot</text>
+    <text x="24" y="96" class="sans" font-size="12.2" fill="#524944">SaaS full-stack dédié à la gestion d'une auto-école.</text>
+    <text x="24" y="113" class="sans" font-size="12.2" fill="#524944">Centralisation des plannings et livret numérique.</text>
+    <g transform="translate(24, 130)">
+      <rect x="0" y="0" width="54" height="22" rx="6" fill="#F3EFEA" stroke="#E5DDD3" stroke-width="1" />
+      <text x="27" y="14.5" text-anchor="middle" class="mono" font-size="9.5" fill="#3B332F">React</text>
+      <rect x="61" y="0" width="76" height="22" rx="6" fill="#F3EFEA" stroke="#E5DDD3" stroke-width="1" />
+      <text x="99" y="14.5" text-anchor="middle" class="mono" font-size="9.5" fill="#3B332F">TypeScript</text>
+      <rect x="144" y="0" width="46" height="22" rx="6" fill="#F3EFEA" stroke="#E5DDD3" stroke-width="1" />
+      <text x="167" y="14.5" text-anchor="middle" class="mono" font-size="9.5" fill="#3B332F">Vite</text>
+      <rect x="197" y="0" width="38" height="22" rx="6" fill="#F6ECEF" stroke="#E0C8CE" stroke-width="1" />
+      <text x="216" y="14.5" text-anchor="middle" class="mono" font-size="9.5" fill="#6E162B">+5</text>
+    </g>
+  </g>
+
+  
+  <g transform="translate(0, 248)">
+    <rect x="0.75" y="0.75" width="428.5" height="164.5" rx="14" fill="#FFFFFF" stroke="#E2D9CE" stroke-width="1.2" />
+    <rect x="24" y="22" width="82" height="20" rx="5" fill="#F2E4E7" stroke="#DFC4CA" stroke-width="1" />
+    <text x="65" y="35.5" text-anchor="middle" class="mono" font-size="9" font-weight="700" letter-spacing="0.6" fill="#6E162B">PERSONNEL</text>
+    <text x="406" y="35.5" text-anchor="end" class="mono" font-size="9.5" letter-spacing="0.6" fill="#7D716B">FULL-STACK &amp; SAAS</text>
+    <text x="24" y="72" class="sans" font-size="18.5" font-weight="700" letter-spacing="-0.4" fill="#1A1615">SaaSBat</text>
+    <text x="24" y="96" class="sans" font-size="12.2" fill="#524944">Application web destinée aux artisans du bâtiment.</text>
+    <text x="24" y="113" class="sans" font-size="12.2" fill="#524944">Centralise la gestion de l'entreprise et des clients.</text>
+    <g transform="translate(24, 130)">
+      <rect x="0" y="0" width="62" height="22" rx="6" fill="#F3EFEA" stroke="#E5DDD3" stroke-width="1" />
+      <text x="31" y="14.5" text-anchor="middle" class="mono" font-size="9.5" fill="#3B332F">PHP 8.3</text>
+      <rect x="69" y="0" width="82" height="22" rx="6" fill="#F3EFEA" stroke="#E5DDD3" stroke-width="1" />
+      <text x="110" y="14.5" text-anchor="middle" class="mono" font-size="9.5" fill="#3B332F">Symfony 8.1</text>
+      <rect x="158" y="0" width="90" height="22" rx="6" fill="#F3EFEA" stroke="#E5DDD3" stroke-width="1" />
+      <text x="203" y="14.5" text-anchor="middle" class="mono" font-size="9.5" fill="#3B332F">Doctrine ORM</text>
+      <rect x="255" y="0" width="38" height="22" rx="6" fill="#F6ECEF" stroke="#E0C8CE" stroke-width="1" />
+      <text x="274" y="14.5" text-anchor="middle" class="mono" font-size="9.5" fill="#6E162B">+5</text>
+    </g>
+  </g>
+
+  
+  <g transform="translate(450, 248)">
+    <rect x="0.75" y="0.75" width="428.5" height="164.5" rx="14" fill="#FFFFFF" stroke="#E2D9CE" stroke-width="1.2" />
+    <rect x="24" y="22" width="144" height="20" rx="5" fill="#F3EFEA" stroke="#DFD6CC" stroke-width="1" />
+    <text x="96" y="35.5" text-anchor="middle" class="mono" font-size="9" font-weight="700" letter-spacing="0.6" fill="#4A413C">BOREAL · 24H DU MANS</text>
+    <text x="406" y="35.5" text-anchor="end" class="mono" font-size="9.5" letter-spacing="0.6" fill="#7D716B">SOFTWARE &amp; IOT</text>
+    <text x="24" y="72" class="sans" font-size="18.5" font-weight="700" letter-spacing="-0.4" fill="#1A1615">TotalEnergies — 24h du Mans</text>
+    <text x="24" y="96" class="sans" font-size="12.2" fill="#524944">Animation interactive software &amp; hardware (éd. 2026).</text>
+    <text x="24" y="113" class="sans" font-size="12.2" fill="#524944">Tablette AR, rubans LED et classement temps réel.</text>
+    <g transform="translate(24, 130)">
+      <rect x="0" y="0" width="54" height="22" rx="6" fill="#F3EFEA" stroke="#E5DDD3" stroke-width="1" />
+      <text x="27" y="14.5" text-anchor="middle" class="mono" font-size="9.5" fill="#3B332F">Vue.js</text>
+      <rect x="61" y="0" width="60" height="22" rx="6" fill="#F3EFEA" stroke="#E5DDD3" stroke-width="1" />
+      <text x="91" y="14.5" text-anchor="middle" class="mono" font-size="9.5" fill="#3B332F">Node.js</text>
+      <rect x="128" y="0" width="80" height="22" rx="6" fill="#F3EFEA" stroke="#E5DDD3" stroke-width="1" />
+      <text x="168" y="14.5" text-anchor="middle" class="mono" font-size="9.5" fill="#3B332F">WebSockets</text>
+      <rect x="215" y="0" width="64" height="22" rx="6" fill="#F3EFEA" stroke="#E5DDD3" stroke-width="1" />
+      <text x="247" y="14.5" text-anchor="middle" class="mono" font-size="9.5" fill="#3B332F">MariaDB</text>
+      <rect x="286" y="0" width="88" height="22" rx="6" fill="#F3EFEA" stroke="#E5DDD3" stroke-width="1" />
+      <text x="330" y="14.5" text-anchor="middle" class="mono" font-size="9.5" fill="#3B332F">Raspberry Pi</text>
+    </g>
+  </g>
+</svg>
