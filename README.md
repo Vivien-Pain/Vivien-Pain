@@ -32,11 +32,11 @@
 </div>
 
 <p align="center">
-  <a href="https://vivien-pain.vercel.app/"><b>Feyt'Asso ↗</b></a> &nbsp;·&nbsp;
-  <a href="https://vivien-pain.vercel.app/"><b>DrivPilot ↗</b></a> &nbsp;·&nbsp;
-  <a href="https://vivien-pain.vercel.app/"><b>SaaSBat ↗</b></a> &nbsp;·&nbsp;
-  <a href="https://vivien-pain.vercel.app/"><b>TotalEnergies — 24h du Mans ↗</b></a> &nbsp;·&nbsp;
-  <a href="https://github.com/Vivien-Pain?tab=repositories"><b>Dépôts GitHub ↗</b></a>
+  <a href="https://vivien-pain.vercel.app/"><img src="https://img.shields.io/badge/Feyt'Asso-%E2%86%97-6e162b?style=flat-square&labelColor=241f21" alt="Feyt'Asso" /></a>
+  <a href="https://vivien-pain.vercel.app/"><img src="https://img.shields.io/badge/DrivPilot-%E2%86%97-6e162b?style=flat-square&labelColor=241f21" alt="DrivPilot" /></a>
+  <a href="https://vivien-pain.vercel.app/"><img src="https://img.shields.io/badge/SaaSBat-%E2%86%97-6e162b?style=flat-square&labelColor=241f21" alt="SaaSBat" /></a>
+  <a href="https://vivien-pain.vercel.app/"><img src="https://img.shields.io/badge/TotalEnergies%2024h-%E2%86%97-6e162b?style=flat-square&labelColor=241f21" alt="TotalEnergies 24h du Mans" /></a>
+  <a href="https://github.com/Vivien-Pain?tab=repositories"><img src="https://img.shields.io/badge/Tous%20les%20d%C3%A9p%C3%B4ts-%E2%86%97-241f21?style=flat-square&labelColor=1a1615" alt="Dépôts GitHub" /></a>
 </p>
 
 <details>
