@@ -70,7 +70,7 @@
 
 <br />
 
-### `03 · PARCOURS` — Une trajectoire en construction
+### 03 · PARCOURS — Une trajectoire en construction
 
 | Période | Rôle / Diplôme | Structure | Faits marquants |
 | :--- | :--- | :--- | :--- |
@@ -82,7 +82,7 @@
 
 <br />
 
-### `04 · ACTIVITÉ` — Contributions GitHub
+### 04 · ACTIVITÉ — Contributions GitHub
 
 <div align="center">
   <picture>
