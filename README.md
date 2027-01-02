@@ -70,17 +70,13 @@
 
 <br />
 
-### 03 · PARCOURS — Une trajectoire en construction
-
-| Période | Rôle / Diplôme | Structure | Faits marquants |
-| :--- | :--- | :--- | :--- |
-| **Fév. – Mai 2026** *(16 sem.)* | **Stage Développeur Web** | **COGEP** · Bourges | Immersion longue full-stack et contribution à des produits en conditions réelles. |
-| **Avr. – Mai 2025** | **Stage Développeur Web (2e année)** | **Boreal Business** · Bourges | Animation **TotalEnergies** (24h du Mans — éd. 2026) software &amp; hardware : tablette AR, rubans LED, classement temps réel. |
-| **Avr. – Juin 2024** | **Stage Développeur Web (1re année)** | **Boreal Business** · Bourges | WebSockets temps réel (**Assetto Corsa** / 24h Race), visuels **Planet Monoculture**, refonte UX **Moviko**. |
-| **2023 – Aujourd'hui** | **BUT MMI** | **IUT du Limousin** | Parcours développement web &amp; dispositifs interactifs (objectif **Master MIAGE** à Orléans). |
-| **2023** | **Baccalauréat STI2D** | — | Mention Assez Bien. |
-
-<br />
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/timeline-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/timeline-light.svg" />
+    <img alt="Parcours et expériences : COGEP, Boreal Business, BUT MMI, Baccalauréat STI2D" src="assets/timeline-light.svg" width="100%" />
+  </picture>
+</div>
 
 ### 04 · ACTIVITÉ — Contributions GitHub
 
