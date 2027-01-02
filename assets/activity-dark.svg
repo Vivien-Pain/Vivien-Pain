@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 58" width="880" height="58" role="img" aria-label="04 · Activité — Contributions GitHub">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; }
+    </style>
+  </defs>
+
+  <text x="2" y="16" class="mono" font-size="10.5" font-weight="600" letter-spacing="1.6" fill="#6E162B">04 · ACTIVITÉ</text>
+  <text x="2" y="47" class="sans" font-size="28" font-weight="800" letter-spacing="-0.8" fill="#1A1615">Contributions GitHub</text>
+  <text x="878" y="44" text-anchor="end" class="sans" font-size="12.5" fill="#6E635D">Historique &amp; régularité des commits</text>
+</svg>

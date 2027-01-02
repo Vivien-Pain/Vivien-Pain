@@ -78,7 +78,13 @@
   </picture>
 </div>
 
-### 04 · ACTIVITÉ — Contributions GitHub
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/activity-light.svg" />
+    <img alt="04 · Activité — Contributions GitHub" src="assets/activity-light.svg" width="100%" />
+  </picture>
+</div>
 
 <div align="center">
   <picture>
